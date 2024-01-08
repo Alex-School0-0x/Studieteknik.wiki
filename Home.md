@@ -1,6 +1,5 @@
 # Studieteknik
 ### [Se Målpind](https://github.com/Alex-School0-0x/Studieteknik/wiki/M%C3%A5lpind-side)
-### [My Board](https://github.com/users/Alex-School0-0x/projects/1/views/1)
 ### Markdown : [Tutorial](https://www.markdowntutorial.com/)
 * [Italics and Bold](https://github.com/Alex-School0-0x/Studieteknik/wiki/Italics-and-Bold)
 * [Headers](https://github.com/Alex-School0-0x/Studieteknik/wiki/Headers)
